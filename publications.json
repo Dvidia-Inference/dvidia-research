@@ -6,6 +6,19 @@
   "contributor": null,
   "publications": [
     {
+      "slug": "piper-table-reuse-v01",
+      "title": "How fast can PiPER start tidying a familiar table?",
+      "source": "reports/PiPER table reuse v01.md",
+      "date": "2026-12-02",
+      "type": "Paired simulation and camera import benchmark",
+      "status": "16 paired layouts · 28 matching camera frames · 6/12 changed tables restored",
+      "topics": [
+        "physical-grounding",
+        "evaluation-provenance"
+      ],
+      "abstract": "Reusing a prepared PiPER scene reduced median time to first measured simulated motion from 390 to 56 ms across twelve shuffles. Both variants completed the same six shuffles and left four tidy tables alone. A separate recorded-image importer registered three tagged cubes in two synthetic views, with 0.324 mm maximum center error and a 2.35 ms warm median from file to layout. Physical camera accuracy and exposure-to-simulator latency remain unmeasured."
+    },
+    {
       "slug": "piper-tidy-table-v01",
       "title": "Can PiPER remember a tidy table and restore it?",
       "source": "reports/PiPER tidy table v01.md",
